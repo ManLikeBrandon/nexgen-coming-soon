@@ -43,7 +43,7 @@ var LABELS = {
     email: 'Email Address',
     age: 'Age',
     city: 'City / Town',
-    program: 'Program',
+    program: 'Applying As',
     motivation: 'Motivation',
     heard: 'How They Heard About Us',
     profession: 'Profession / Industry',

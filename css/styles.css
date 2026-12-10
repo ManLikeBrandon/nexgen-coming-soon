@@ -1645,3 +1645,19 @@ details[open] .faq-icon { transform: rotate(45deg); }
         padding: 1.5rem 0 0;
     }
 }
+
+/* ============================================================
+   SCROLL REVEAL (js/reveal.js adds these classes)
+   ============================================================ */
+.reveal {
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+.reveal.is-visible {
+    opacity: 1;
+    transform: none;
+}
+@media print {
+    .reveal { opacity: 1 !important; transform: none !important; }
+}

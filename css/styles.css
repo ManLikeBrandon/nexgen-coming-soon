@@ -1469,8 +1469,8 @@ details[open] .faq-icon { transform: rotate(45deg); }
     .footer-grid { grid-template-columns: 1fr; gap: 1.75rem; }
     .footer-bottom { flex-direction: column; text-align: center; }
     .footer-bottom-links { justify-content: center; }
-    .hero-inner { padding: 4rem 1.5rem 3rem; }
-    .page-hero-inner { padding: 3rem 1.5rem 2.5rem; }
+    .hero-inner { padding: 4rem 2rem 3rem; }
+    .page-hero-inner { padding: 3rem 2rem 2.5rem; }
     .cta-section { padding: 4rem 1.5rem; }
     .stats-inner { grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
     .donation-grid { grid-template-columns: repeat(2, 1fr); }

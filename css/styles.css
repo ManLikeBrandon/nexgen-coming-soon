@@ -199,12 +199,14 @@ p:last-child { margin-bottom: 0; }
 .hero::before {
     content: none;
 }
-/* Left-aligned, lined up with the logo in the header */
+/* Left-aligned with the footer's content column and divider line */
 .hero-inner {
     position: relative;
     z-index: 2;
     width: 100%;
-    padding: 5rem 2rem 5rem calc(2rem + clamp(1rem, 4vw, 4rem));
+    max-width: calc(1100px + 4rem);
+    margin: 0 auto;
+    padding: 5rem 2rem;
 }
 .hero-eyebrow {
     font-family: var(--font-accent);

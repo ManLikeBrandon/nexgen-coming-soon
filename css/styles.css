@@ -894,12 +894,14 @@ button[disabled] {
     margin-bottom: 0.2rem;
 }
 .contact-detail p { font-size: 0.95rem; color: var(--dark-text); }
-/* Social links hover exactly like the footer links */
+/* Social links: black and underlined on hover */
 .social-links a { transition: color 0.2s; }
 .social-links a:hover,
 .social-links a:focus-visible {
-    color: var(--yellow);
-    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.9), 0 0 12px rgba(249, 222, 43, 0.4);
+    color: #000000;
+    font-weight: 400;
+    text-decoration: underline;
+    text-underline-offset: 3px;
 }
 
 /* ============================================================

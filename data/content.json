@@ -5,7 +5,7 @@
       "regions": {
         "heroEyebrow": { "label": "Hero Eyebrow", "type": "text", "value": "Rise. Lead. Succeed." },
         "heroTitle": { "label": "Hero Title", "type": "html", "value": "Empowering<br><span class=\"hl\">Future</span><br>Leaders" },
-        "heroSubtitle": { "label": "Hero Subtitle", "type": "text", "value": "The NexGen Leaders Foundation is a non-profit company of young professionals and emerging leaders dedicated to empowering youth in the Southern Suburbs through mentorship, educational support, and leadership development." },
+        "heroSubtitle": { "label": "Hero Subtitle", "type": "text", "value": "The NexGen Leaders Foundation is a non-profit organisation of young professionals and emerging leaders dedicated to empowering youth in the Southern Suburbs through mentorship, educational support, and leadership development." },
         "missionEyebrow": { "label": "Mission Eyebrow", "type": "text", "value": "Who We Are" },
         "missionTitle": { "label": "Mission Title", "type": "html", "value": "Built for the <span class=\"accent\">People Who Come Next</span>" },
         "missionBodyOne": { "label": "Mission Body One", "type": "text", "value": "We bridge the gap between potential and opportunity by walking alongside students with relatable mentorship and practical guidance for academic and career growth." },
@@ -22,7 +22,7 @@
       "regions": {
         "heroEyebrow": { "label": "Hero Eyebrow", "type": "text", "value": "Who We Are" },
         "heroTitle": { "label": "Hero Title", "type": "html", "value": "Our Story, Mission<br>&amp; Vision" },
-        "heroIntro": { "label": "Hero Intro", "type": "text", "value": "The NexGen Leaders Foundation (NGL) is a non-profit company led by young professionals and emerging leaders who are committed to empowering youth in the Southern Suburbs." },
+        "heroIntro": { "label": "Hero Intro", "type": "text", "value": "The NexGen Leaders Foundation (NGL) is a non-profit organisation led by young professionals and emerging leaders who are committed to empowering youth in the Southern Suburbs." },
         "storyTitle": { "label": "Story Title", "type": "html", "value": "Built on a <span class=\"accent\">Simple Observation</span>" },
         "storyBodyOne": { "label": "Story Body One", "type": "text", "value": "NexGen Leaders Foundation began with a simple but powerful realization: there is an abundance of talent in our local schools, but a shortage of the guidance needed to unlock it." },
         "storyBodyTwo": { "label": "Story Body Two", "type": "text", "value": "In early 2026, the foundation was established by Amber Dreyer and Michai Mentor. They saw recurring gaps in the Southern Suburbs, where ambitious students had potential but not always a clear roadmap into higher education and professional opportunities." },

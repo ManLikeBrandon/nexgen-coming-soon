@@ -225,6 +225,20 @@ p:last-child { margin-bottom: 0; }
     margin-bottom: 2.5rem;
     line-height: 1.75;
 }
+/* Registration badge under the home hero text */
+.hero-reg {
+    display: inline-block;
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 0.78rem;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--white);
+    border: 1px solid rgba(249, 222, 43, 0.6);
+    padding: 0.4rem 0.9rem;
+    margin: -0.5rem 0 2rem;
+}
+
 .hero-actions {
     display: flex;
     gap: 1rem;

@@ -353,6 +353,9 @@ p:last-child { margin-bottom: 0; }
     display: block;
     margin-bottom: 0.5rem;
 }
+/* Extra space when a new heading follows content in the same section */
+.section-eyebrow-spaced { margin-top: 5rem; }
+@media (max-width: 768px) { .section-eyebrow-spaced { margin-top: 3.5rem; } }
 .section-black .section-eyebrow { color: rgba(255,255,255,0.45); }
 .section-yellow .section-eyebrow { color: rgba(0,0,0,0.55); }
 

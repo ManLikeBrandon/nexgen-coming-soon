@@ -890,6 +890,14 @@ button[disabled] {
     margin-bottom: 0.2rem;
 }
 .contact-detail p { font-size: 0.95rem; color: var(--dark-text); }
+/* Social links turn bold and yellow on hover, like the footer links */
+.social-links a { transition: color 0.2s; }
+.social-links a:hover,
+.social-links a:focus-visible {
+    color: var(--yellow);
+    font-weight: 700;
+    text-shadow: 1px 1px 0 rgba(0, 0, 0, 0.85), 2px 3px 5px rgba(0, 0, 0, 0.3);
+}
 
 /* ============================================================
    FOOTER

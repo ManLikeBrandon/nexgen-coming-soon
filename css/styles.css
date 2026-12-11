@@ -24,7 +24,7 @@
     /* Acumin Pro (Adobe Fonts) is primary; Source Sans 3 is the free fallback. */
     --font-heading: 'acumin-pro', 'Source Sans 3', system-ui, -apple-system, 'Segoe UI', sans-serif;
     --font-body:    'acumin-pro', 'Source Sans 3', system-ui, -apple-system, 'Segoe UI', sans-serif;
-    --font-accent:  'Kaushan Script', cursive;
+    --font-accent:  var(--font-heading);
 }
 
 /* ---- RESET ---- */
@@ -216,7 +216,8 @@ p:last-child { margin-bottom: 0; }
 }
 .hero-eyebrow {
     font-family: var(--font-accent);
-    font-size: 1.5rem;
+    font-weight: 700;
+    font-size: 1.25rem;
     color: var(--yellow);
     display: block;
     margin-bottom: 1rem;
@@ -778,6 +779,7 @@ button[disabled] {
 }
 .callout-accent {
     font-family: var(--font-accent);
+    font-weight: 700;
     font-size: 1.3rem;
     color: var(--black);
     margin-bottom: 0.5rem;
@@ -938,7 +940,8 @@ button[disabled] {
 }
 .footer-slogan {
     font-family: var(--font-accent);
-    font-size: 1.2rem;
+    font-weight: 700;
+    font-size: 1rem;
     color: var(--yellow);
 }
 .footer-col h4 {

@@ -14,7 +14,8 @@
     --mid-grey:   #5e6670;
     --light-grey: #dce2e8;
     --header-bg:  #000000;
-    --nav-h:      136px;
+    --nav-h:      144px;
+    --brand-h:    80px;
 
     --shadow:    0 10px 24px rgba(0, 0, 0, 0.12);
     --shadow-sm: 0 6px 14px rgba(0, 0, 0, 0.1);
@@ -23,7 +24,7 @@
     /* Acumin Pro (Adobe Fonts) is primary; Source Sans 3 is the free fallback. */
     --font-heading: 'acumin-pro', 'Source Sans 3', system-ui, -apple-system, 'Segoe UI', sans-serif;
     --font-body:    'acumin-pro', 'Source Sans 3', system-ui, -apple-system, 'Segoe UI', sans-serif;
-    --font-accent:  'Permanent Marker', cursive;
+    --font-accent:  'Kaushan Script', cursive;
 }
 
 /* ---- RESET ---- */
@@ -86,7 +87,8 @@ p:last-child { margin-bottom: 0; }
     gap: 10px;
     flex-shrink: 0;
     flex-basis: 100%;
-    height: 72px;
+    height: var(--brand-h);
+    padding-top: 10px;
     padding-left: clamp(1rem, 4vw, 4rem);
 }
 .nav-brand img {
@@ -113,7 +115,7 @@ p:last-child { margin-bottom: 0; }
     align-items: center;
     justify-content: center;
     flex-basis: 100%;
-    height: calc(var(--nav-h) - 72px - 2px);
+    height: calc(var(--nav-h) - var(--brand-h) - 2px);
     border-top: 1px solid rgba(255, 255, 255, 0.08);
     gap: clamp(1.5rem, 3.2vw, 3.25rem);
 }
@@ -214,7 +216,7 @@ p:last-child { margin-bottom: 0; }
 }
 .hero-eyebrow {
     font-family: var(--font-accent);
-    font-size: 1.25rem;
+    font-size: 1.5rem;
     color: var(--yellow);
     display: block;
     margin-bottom: 1rem;
@@ -936,7 +938,7 @@ button[disabled] {
 }
 .footer-slogan {
     font-family: var(--font-accent);
-    font-size: 1rem;
+    font-size: 1.2rem;
     color: var(--yellow);
 }
 .footer-col h4 {
@@ -1456,7 +1458,7 @@ details[open] .faq-icon { transform: rotate(45deg); }
     /* Nav mobile: logo left, Donate + hamburger right */
     :root { --nav-h: 70px; }
     .nav { flex-wrap: nowrap; justify-content: space-between; padding: 0 1rem; }
-    .nav-brand { flex-basis: auto; height: auto; padding-left: 0.5rem; }
+    .nav-brand { flex-basis: auto; height: auto; padding-top: 4px; padding-left: 0.5rem; }
     .nav-brand img { height: 40px; }
     .nav-links { display: none; }
     .nav-links li:has(.nav-cta) { display: none; }

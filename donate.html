@@ -16,8 +16,8 @@
     <meta name="description" content="Support the NexGen Leaders Foundation. Make a secure donation through PayFast and help fund youth mentorship, education support, and leadership development.">
     <!-- Brand type: Acumin Pro (Adobe Fonts). Paste your Adobe Fonts kit <link> below to enable it; -->
     <!-- until then the site uses Source Sans 3, a close free fallback. -->
-    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@300;400;600;700&family=Permanent+Marker&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/styles.css?v=20261210f">
+    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@300;400;600;700&family=Kaushan+Script&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css?v=20261211">
     <link rel="icon" href="favicon.ico" sizes="any">
     <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
@@ -28,11 +28,11 @@
 <body>
 
 <nav class="nav" id="main-nav">
-    <a class="nav-brand" href="index">
+    <a class="nav-brand" href="/">
         <img src="img/nexgen-logo-light.png" alt="NexGen Leaders Foundation">
     </a>
     <ul class="nav-links" id="nav-links">
-        <li><a href="index">Home</a></li>
+        <li><a href="/">Home</a></li>
         <li><a href="about">About</a></li>
         <li><a href="programs">Programs</a></li>
         <li><a href="team">Our Team</a></li>
@@ -49,7 +49,7 @@
 <div class="page-hero">
     <div class="page-hero-inner">
         <div class="breadcrumb">
-            <a href="index">Home</a> &nbsp;/&nbsp; <span>Donate</span>
+            <a href="/">Home</a> &nbsp;/&nbsp; <span>Donate</span>
         </div>
         <span class="eyebrow" data-region="heroEyebrow">Support Our Work</span>
         <h1 data-region="heroTitle" data-render="html">Invest in the<br>Next Generation</h1>
@@ -269,8 +269,8 @@
 </footer>
 
 <script>
-    if (window.location.pathname.endsWith('.html')) {
-        const cleanPath = window.location.pathname.replace(/\.html$/, '');
+    if (/(\.html|\/index)$/.test(window.location.pathname)) {
+        const cleanPath = window.location.pathname.replace(/\.html$/, '').replace(/\/index$/, '/');
         window.history.replaceState({}, '', `${cleanPath}${window.location.search}${window.location.hash}`);
     }
 

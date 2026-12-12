@@ -460,9 +460,17 @@ p:last-child { margin-bottom: 0; }
     box-shadow: 0 16px 30px rgba(0, 0, 0, 0.16);
 }
 .card-icon {
-    font-size: 2.2rem;
-    margin-bottom: 1rem;
-    display: block;
+    width: 56px;
+    height: 56px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--yellow-soft);
+    border: 1px solid rgba(0, 0, 0, 0.2);
+    box-shadow: var(--shadow-sm);
+    color: var(--black);
+    font-size: 1.6rem;
+    margin-bottom: 1.25rem;
 }
 .card-tag {
     font-family: var(--font-heading);
@@ -517,7 +525,8 @@ p:last-child { margin-bottom: 0; }
     gap: 1rem;
 }
 .program-card-icon {
-    font-size: 2.5rem;
+    color: var(--yellow);
+    font-size: 2.25rem;
     flex-shrink: 0;
     line-height: 1;
 }
@@ -1666,3 +1675,15 @@ details[open] .faq-icon { transform: rotate(45deg); }
 @media print {
     .reveal { opacity: 1 !important; transform: none !important; }
 }
+
+/* Line icons (inline SVG) inside the icon boxes */
+.icon {
+    width: 1em;
+    height: 1em;
+    display: block;
+    flex-shrink: 0;
+}
+.value-icon,
+.contact-icon { color: var(--black); }
+.value-icon { font-size: 1.45rem; }
+.contact-icon { font-size: 1.3rem; }

@@ -57,9 +57,9 @@
         "heroEyebrow": { "label": "Hero Eyebrow", "type": "text", "value": "Join Us" },
         "heroTitle": { "label": "Hero Title", "type": "html", "value": "Find Your Place<br>in the Work" },
         "heroIntro": { "label": "Hero Intro", "type": "text", "value": "How to engage is simple: apply as a student, register as a mentor, volunteer your skills, or partner with us to strengthen youth leadership in our communities." },
-        "pageIntro": { "label": "Page Intro", "type": "text", "value": "We run two application intakes each year. If applications are closed when you apply, your submission is held for the next review round and you will receive updates by email." },
-        "intakeCalloutTitle": { "label": "Intake Callout Title", "type": "text", "value": "2026 Intake Windows" },
-        "intakeCalloutBody": { "label": "Intake Callout Body", "type": "text", "value": "Intake 1: February to March. Intake 2: August to September. Early applications are encouraged." }
+        "pageIntro": { "label": "Page Intro", "type": "text", "value": "Applications open towards the end of each school year and stay open until the beginning of the new school year. If you apply after the cutoff date, we could potentially still be able to assist you, and you will receive updates by email." },
+        "intakeCalloutTitle": { "label": "Intake Callout Title", "type": "text", "value": "Application Window" },
+        "intakeCalloutBody": { "label": "Intake Callout Body", "type": "text", "value": "Applications open towards the end of each school year and close at the beginning of the new school year. Early applications are encouraged." }
       }
     },
     "contact": {
